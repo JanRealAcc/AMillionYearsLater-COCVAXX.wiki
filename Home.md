@@ -22,8 +22,7 @@ Welcome to the AMillionYearsLater-COCVAXX wiki!
 
 _SOURCE FOR .XML LOGIN SECTION:_ 
 
-https://github.com/JanRealAcc/AMillionYearsLater-COCVAXX/blob/master/app/src/main/res/layout/activity_registration_user.xml
-
+https://github.com/JanRealAcc/AMillionYearsLater-COCVAXX/blob/master/app/src/main/res/layout/activity_main.xml
 
 _SOURCE FOR .XML REGISTRATION SECTION:_ 
 
