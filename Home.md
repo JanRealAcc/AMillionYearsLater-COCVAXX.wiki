@@ -14,7 +14,7 @@ Welcome to the AMillionYearsLater-COCVAXX wiki!
 ### .JAVA (Dari ka mag edit sa imong program aron mo function ang system)
 
 
-## `LOGIN `
+## `LOGIN AND REGISTRATION`
 
 ![Screenshot_1645277661](https://user-images.githubusercontent.com/98929444/154803060-ab118a7f-61e4-4b61-8720-67ee349c48ec.png)
 
